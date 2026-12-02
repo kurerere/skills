@@ -7,6 +7,8 @@ description: SylixOS 及 ECS、JSRE、VSOA、RealEvo-Stream、Armory 相关任�
 
 先确定用户要查询、修改、构建、部署还是调试，读取当前项目约定。目标、架构、SDK、工具链、构建入口和操作范围来自当前任务与项目配置；缺少必需信息时再询问。具体流程按下表读取，不将各分支串成固定流水线。
 
+连接板卡时，按[板卡操作](references/board-operations.md)复用已提供的凭据或直接使用内置默认值。
+
 ## 按任务读取
 
 | 任务 | 参考 |
